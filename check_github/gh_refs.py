@@ -29,7 +29,7 @@ def extract_github_refs(extracted_data):
                 profiles.append((owner, field))
 
         # Detect FontAwesome/NerdFont glyphs (, ) or 'github: <username>'
-        for m in re.finditer(r'(?:[]|(?:^|\s)github[:\s])\s*([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))(?:/([A-Za-z0-9._-]+))?', text, re.I):
+        for m in re.finditer(r'(?:[]|(?:^|\s)github\s*:)\s*([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))(?:/([A-Za-z0-9._-]+))?', text, re.I):
             owner, name = m.group(1), m.group(2)
             if owner.lower() in _RESERVED:
                 continue

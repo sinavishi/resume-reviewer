@@ -183,3 +183,4 @@ typing-inspection==0.4.4
     # via pydantic
 urllib3==2.8.0
     # via requests
+python-dotenv
