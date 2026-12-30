@@ -21,7 +21,7 @@ PARSED_RESUME_PATH = "outputs/parsed_resume.json"
 RAW_TEXT_PATH = "outputs/raw_resume_text.txt"
 DEFAULT_PDF = r"C:\Users\prans\AppData\Local\paolino\zapfast\cache\accounts\1\media\AC282526F5D9EE15746583E637BB1DB4-cv.pdf"
 JOB_TITLE = "AI Engineer"
-OLLAMA_MODEL = "huihui_ai/qwen3.5-abliterated:9b"
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "huihui_ai/qwen3.5-abliterated:9b")
 
 
 def ensure_sample_data():
